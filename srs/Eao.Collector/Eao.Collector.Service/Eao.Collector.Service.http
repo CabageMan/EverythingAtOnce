@@ -1,0 +1,6 @@
+@Eao.Collector.Service_HostAddress = http://localhost:5130
+
+GET {{Eao.Collector.Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
